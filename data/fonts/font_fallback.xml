@@ -24,7 +24,7 @@
       <axis tag="wdth" stylevalue="75.0"/>
     </font>
   </family>
-  <family name="roboto">
+  <family name="roboto" preload="always">
     <font supportedAxes="wght,ital">
       Roboto-Regular.ttf
       <axis tag="wdth" stylevalue="100.0"/>

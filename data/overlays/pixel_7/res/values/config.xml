@@ -348,4 +348,7 @@
 
     <!-- Whether to enable blur expansion (surface blurs) -->
     <bool name="config_enableBlurExpansion">false</bool>
+
+    <!-- Whether to update the operator name after carrier config is loaded. -->
+    <bool name="config_update_operator_name_after_carrier_config_loaded">true</bool>
 </resources>

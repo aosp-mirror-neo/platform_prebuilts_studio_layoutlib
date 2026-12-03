@@ -307,4 +307,8 @@
 
     <!-- Whether to enable fp unlock when screen turns off on udfps devices -->
     <bool name="config_screen_off_udfps_enabled">false</bool>
+
+    <!-- Whether to update the operator name after carrier config is loaded. -->
+    <bool name="config_update_operator_name_after_carrier_config_loaded">true</bool>
+
 </resources>

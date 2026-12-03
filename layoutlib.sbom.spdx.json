@@ -3,37 +3,37 @@
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "LayoutLib",
-    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2026-10-29T12:37:03Z",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2026-12-03T13:15:53Z",
     "creationInfo": {
         "creators": [
             "Organization: Google LLC",
             "Person: jgaillard@google.com"
         ],
-        "created": "2026-10-29T12:37:03Z"
+        "created": "2026-12-03T13:15:53Z"
     },
     "externalDocumentRefs": [
         {
             "externalDocumentId": "DocumentRef-layoutlib",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/Android/sdk_phone64_arm64/emu64a:17/CLR2.260407.054/16755582:userdebug/test-keys/layoutlib",
+            "spdxDocument": "https://spdx.google/fc4d725c-a83b-56ce-998a-18eaa3e31208",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "cc79b8ba4c89649d639247916b7b91c4b6498c8b"
+                "checksumValue": "09521b120df492fc6434d58f7e439dc0da9ce724"
             }
         },
         {
             "externalDocumentId": "DocumentRef-layoutlib-mac",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-10-29T12:37:03Z",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-12-03T13:15:53Z",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "a535ff0767ea833020bdb9a3bdb53649d5919de4"
+                "checksumValue": "5b5b279de3799ba8d4ffdfeb6faea52c4be94931"
             }
         },
         {
             "externalDocumentId": "DocumentRef-framework-res",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-10-29T12:37:03Z",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-12-03T13:15:53Z",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "8fd05f621a487958e91c3a1da760931c8bf9a692"
+                "checksumValue": "56f55c3f4731a92cc390877a4af432ee7d6e8d9e"
             }
         }
     ],

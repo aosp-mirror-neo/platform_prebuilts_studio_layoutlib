@@ -278,8 +278,8 @@
          1) Contain at least two entries
          2) Be the same length as config_displayWhiteBalanceLowLightAmbientBiases. -->
     <array name ="config_displayWhiteBalanceLowLightAmbientBrightnesses">
-        <item>3.0</item>
         <item>10.0</item>
+        <item>20.0</item>
     </array>
 
     <!-- See DisplayWhiteBalanceController.
@@ -293,8 +293,8 @@
          1) Contain at least two entries
          2) Be the same length as config_displayWhiteBalanceLowLightAmbientBiasesStrong. -->
     <array name ="config_displayWhiteBalanceLowLightAmbientBrightnessesStrong">
-        <item>3.0</item>
         <item>10.0</item>
+        <item>20.0</item>
     </array>
 
     <!-- See DisplayWhiteBalanceController.
