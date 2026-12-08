@@ -3,21 +3,21 @@
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "LayoutLib-framework_res",
-    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-12-03T13:15:53Z",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-12-08T15:28:30Z",
     "creationInfo": {
         "creators": [
             "Organization: Google LLC",
             "Tool: Android Build Systems generate-sbom-framework_res"
         ],
-        "created": "2026-12-03T13:15:53Z"
+        "created": "2026-12-08T15:28:30Z"
     },
     "externalDocumentRefs": [
         {
             "externalDocumentId": "DocumentRef-layoutlib",
-            "spdxDocument": "https://spdx.google/fc4d725c-a83b-56ce-998a-18eaa3e31208",
+            "spdxDocument": "https://spdx.google/5be240da-50a5-5a5a-b39f-6301ea91c792",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "09521b120df492fc6434d58f7e439dc0da9ce724"
+                "checksumValue": "7f193e8204a380d4d0f7a69003e04ddba97ccc2c"
             }
         }
     ],
@@ -30,11 +30,11 @@
             "SPDXID": "SPDXRef-PREBUILT-framework-res",
             "downloadLocation": "NONE",
             "filesAnalyzed": true,
-            "versionInfo": "2026-12-03T13:15:53Z",
+            "versionInfo": "2026-12-08T15:28:30Z",
             "supplier": "Organization: Google LLC",
             "licenseDeclared": "NOASSERTION",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "462bc131a3447d066d94912eeb51af6bc4b87a82"
+                "packageVerificationCodeValue": "730fc6dd2f02b97c18ee906cee72de95ee35b2ee"
             },
             "hasFiles": [
                 "SPDXRef-data-framework-res.jar"
@@ -48,7 +48,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "69c0aa8b74e8f9394b8da96b7d4c755da2a70264"
+                    "checksumValue": "ee90b053737e07908ca5d81dc67253a4e3b6c1ec"
                 }
             ],
             "licenseConcluded": "NOASSERTION"

@@ -2,14 +2,14 @@
     "spdxVersion": "SPDX-2.3",
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
-    "name": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys/layoutlib",
-    "documentNamespace": "https://spdx.google/fc4d725c-a83b-56ce-998a-18eaa3e31208",
+    "name": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys/layoutlib",
+    "documentNamespace": "https://spdx.google/5be240da-50a5-5a5a-b39f-6301ea91c792",
     "creationInfo": {
         "creators": [
             "Organization: unknown",
             "Tool: Android Build Systems generate-sbom-1"
         ],
-        "created": "2026-12-02T17:49:37Z"
+        "created": "2026-12-07T20:00:10Z"
     },
     "documentDescribes": [
         "SPDXRef-layoutlib"
@@ -20,11 +20,11 @@
             "SPDXID": "SPDXRef-layoutlib",
             "downloadLocation": "NONE",
             "filesAnalyzed": true,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "481e8db7f177ca27e8e0fe97393a7096e6885062"
+                "packageVerificationCodeValue": "e4783c0bd8a1cec7f33a77e3bf8fc02d4d8c5f6d"
             },
             "hasFiles": [
                 "SPDXRef-build.prop",
@@ -9979,7 +9979,7 @@
             "SPDXID": "SPDXRef-PLATFORM",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -9988,7 +9988,7 @@
             "SPDXID": "SPDXRef-SOURCE-gf-fonts",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10005,7 +10005,7 @@
             "SPDXID": "SPDXRef-SOURCE-roboto-classic",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10022,7 +10022,7 @@
             "SPDXID": "SPDXRef-SOURCE-noto-fonts",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10039,7 +10039,7 @@
             "SPDXID": "SPDXRef-SOURCE-roboto-flex",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10057,7 +10057,7 @@
             "SPDXID": "SPDXRef-SOURCE-rekenaar",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10075,7 +10075,7 @@
             "SPDXID": "SPDXRef-SOURCE-Tex-hyphen",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10093,7 +10093,7 @@
             "SPDXID": "SPDXRef-SOURCE-tensojka",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10111,7 +10111,7 @@
             "SPDXID": "SPDXRef-SOURCE-OpenTaal",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10129,7 +10129,7 @@
             "SPDXID": "SPDXRef-SOURCE-laboratory50",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10147,7 +10147,7 @@
             "SPDXID": "SPDXRef-SOURCE-LibreOffice0x20Swedish0x20Hyphenation0x20Dictionary",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION"
         },
@@ -10165,7 +10165,7 @@
             "SPDXID": "SPDXRef-SOURCE-ICU",
             "downloadLocation": "NONE",
             "filesAnalyzed": false,
-            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.052/17095999:userdebug/test-keys",
+            "versionInfo": "Android/sdk_phone64_arm64/emu64a:17/CLR4.261002.057/17143495:userdebug/test-keys",
             "supplier": "Organization: unknown",
             "licenseDeclared": "NOASSERTION",
             "externalRefs": [
@@ -10193,7 +10193,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "49a1d91451d4035c68bbca20f2ae0c9017d14a45"
+                    "checksumValue": "6f96b535f605e58b35277acee286345c12555446"
                 }
             ],
             "licenseConcluded": "NOASSERTION"
