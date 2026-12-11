@@ -3,37 +3,45 @@
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "LayoutLib",
-    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2026-12-08T15:28:30Z",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2026-12-11T13:35:57Z",
     "creationInfo": {
         "creators": [
             "Organization: Google LLC",
             "Person: jgaillard@google.com"
         ],
-        "created": "2026-12-08T15:28:30Z"
+        "created": "2026-12-11T13:35:57Z"
     },
     "externalDocumentRefs": [
         {
             "externalDocumentId": "DocumentRef-layoutlib",
-            "spdxDocument": "https://spdx.google/5be240da-50a5-5a5a-b39f-6301ea91c792",
+            "spdxDocument": "https://spdx.google/b873bc7b-c144-58f0-8e68-f8cf5406d047",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "7f193e8204a380d4d0f7a69003e04ddba97ccc2c"
+                "checksumValue": "e13ffb5bd6a894e12599695930414e8ea7889dab"
             }
         },
         {
             "externalDocumentId": "DocumentRef-layoutlib-mac",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-12-08T15:28:30Z",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-12-11T13:35:57Z",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "d0f21e88e564f08b99a3d5ba1326b498f963ce85"
+                "checksumValue": "7ff4792238ba1dea9d6e08f2729fe414a0ef8687"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-layoutlib-linux-arm",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/linux-arm-2026-12-11T13:35:57Z",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "830e8dcd3ff462a2a0668002b0f1a345ab54341e"
             }
         },
         {
             "externalDocumentId": "DocumentRef-framework-res",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-12-08T15:28:30Z",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-12-11T13:35:57Z",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "12b49fdafffb364dae485a87686200339e02604e"
+                "checksumValue": "1ce89d0561f7a3e8761dd51de0b44e5527795349"
             }
         }
     ],
@@ -59,6 +67,11 @@
         {
             "spdxElementId": "SPDXRef-PREBUILT-layoutlib",
             "relatedSpdxElement": "DocumentRef-layoutlib-mac:SPDXRef-PREBUILT-layoutlib-mac",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib",
+            "relatedSpdxElement": "DocumentRef-layoutlib-linux-arm:SPDXRef-PREBUILT-layoutlib-linux-arm",
             "relationshipType": "CONTAINS"
         },
         {
