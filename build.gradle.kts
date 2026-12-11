@@ -20,6 +20,8 @@ fun registerNativeTask(nativeFolder: String) {
       include("licenses/icu/**")
       if (nativeFolder.startsWith("mac")) {
         include("licenses/mac/**")
+      } else if (nativeFolder.startsWith("linux")) {
+        include("licenses/linux/**")
       } else {
         include("licenses/$nativeFolder/**")
       }
@@ -45,6 +47,7 @@ tasks.jar {
   from(layout.projectDirectory) {
     include("build.prop")
     include("data/linux/**")
+    include("data/linux-arm/**")
     include("data/mac/**")
     include("data/mac-arm/**")
     include("data/win/**")
@@ -59,23 +62,28 @@ tasks.jar {
 }
 
 registerNativeTask("linux")
+registerNativeTask("linux-arm")
 registerNativeTask("win")
 registerNativeTask("mac")
 registerNativeTask("mac-arm")
 
 val linux: Configuration by createNativeConfig(MachineArchitecture.X86_64, OperatingSystemFamily.LINUX)
+@Suppress("UnstableApiUsage")
+val linuxArm: Configuration by createNativeConfig(MachineArchitecture.ARM64, OperatingSystemFamily.LINUX)
 val windows: Configuration by createNativeConfig(MachineArchitecture.X86_64, OperatingSystemFamily.WINDOWS)
 val macX86: Configuration by createNativeConfig(MachineArchitecture.X86_64, OperatingSystemFamily.MACOS)
 @Suppress("UnstableApiUsage")
 val macArm: Configuration by createNativeConfig(MachineArchitecture.ARM64, OperatingSystemFamily.MACOS)
 
 artifacts.add("linux", tasks["linux"]) {}
+artifacts.add("linuxArm", tasks["linux-arm"]) {}
 artifacts.add("windows", tasks["win"]) {}
 artifacts.add("macX86", tasks["mac"]) {}
 artifacts.add("macArm", tasks["mac-arm"]) {}
 
 val javaComponent = components.findByName("java") as AdhocComponentWithVariants
 javaComponent.addVariantsFromConfiguration(linux) {}
+javaComponent.addVariantsFromConfiguration(linuxArm) {}
 javaComponent.addVariantsFromConfiguration(windows) {}
 javaComponent.addVariantsFromConfiguration(macX86) {}
 javaComponent.addVariantsFromConfiguration(macArm) {}

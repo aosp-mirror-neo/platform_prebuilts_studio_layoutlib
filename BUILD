@@ -46,6 +46,7 @@ filegroup(
         "//prebuilts/studio/layoutlib/data/icu",
         "//prebuilts/studio/layoutlib/data/keyboards",
         "//prebuilts/studio/layoutlib/data/linux",
+        "//prebuilts/studio/layoutlib/data/linux-arm",
         "//prebuilts/studio/layoutlib/data/mac",
         "//prebuilts/studio/layoutlib/data/mac-arm",
         "//prebuilts/studio/layoutlib/data/win",
