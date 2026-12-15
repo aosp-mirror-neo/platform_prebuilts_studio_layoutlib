@@ -1,0 +1,63 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "LayoutLib native libraries for Linux ARM",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/linux-arm-2026-12-11T13:35:57Z",
+    "creationInfo": {
+        "creators": [
+            "Organization: Google LLC",
+            "Person: jgaillard@google.com"
+        ],
+        "created": "2026-12-11T13:35:57Z"
+    },
+    "documentDescribes": [
+        "SPDXRef-PREBUILT-layoutlib-linux-arm"
+    ],
+    "packages": [
+        {
+            "name": "LayoutLib linux-arm",
+            "SPDXID": "SPDXRef-PREBUILT-layoutlib-linux-arm",
+            "downloadLocation": "NONE",
+            "filesAnalyzed": true,
+            "supplier": "Organization: Google LLC",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "2f2fe5b5dac08705204cd8a7d64343edbbefaa15"
+            }
+        }
+    ],
+    "files": [
+        {
+            "fileName": "linux-arm/lib64/layoutlib_jni.so",
+            "SPDXID": "SPDXRef-linux-arm-lib64-layoutlib-jni.so",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b638eadd6ab2b633ca5add32781c8e63566608c9"
+                }
+            ]
+        },
+        {
+            "fileName": "linux-arm/lib64/libandroid_runtime.so",
+            "SPDXID": "SPDXRef-linux-arm-lib64-libandroid-runtime.so",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "247063809850e9f756a3038bc6764a336f6cc753"
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib-linux-arm",
+            "relatedSpdxElement": "SPDXRef-linux-arm-lib64-layoutlib-jni.so",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib-linux-arm",
+            "relatedSpdxElement": "SPDXRef-linux-arm-lib64-libandroid-runtime.so",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

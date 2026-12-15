@@ -3,13 +3,13 @@
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "LayoutLib native libraries for Mac",
-    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-10-29T12:37:03Z",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-12-11T13:35:57Z",
     "creationInfo": {
         "creators": [
             "Organization: Google LLC",
             "Person: jgaillard@google.com"
         ],
-        "created": "2026-10-29T12:37:03Z"
+        "created": "2026-12-11T13:35:57Z"
     },
     "documentDescribes": [
         "SPDXRef-layoutlib-mac"
@@ -22,7 +22,7 @@
             "filesAnalyzed": true,
             "supplier": "Organization: Google LLC",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "eea72f199560e8fe5e33e5305d0ed38d956c0d5b"
+                "packageVerificationCodeValue": "a8d6312e27a803eebd8189913773c975e136e92b"
             }
         }
     ],
@@ -33,7 +33,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "3d9077b8c96886e5eaa9018a0f0e62afe159cce1"
+                    "checksumValue": "bbd5779c8540c8d899105e8c88de78507ccb8bf1"
                 }
             ]
         },
@@ -43,7 +43,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "4b03d6741e75d3edcb311d69b6fa58cce5ec3dc8"
+                    "checksumValue": "a344444278eb8727395dc146f76425394b82ee5a"
                 }
             ]
         },
@@ -53,7 +53,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "849b6fa3db5b6f752ceda500005a979af6f28abc"
+                    "checksumValue": "3df0f458de276cb85dee65cf32ca15f813d3e538"
                 }
             ]
         },
@@ -63,7 +63,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "0de375c80bc60ebde27082fd7a0b618c3b9d2f45"
+                    "checksumValue": "61e073460b660f08f0def0faa5380a385791d1d0"
                 }
             ]
         }
