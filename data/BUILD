@@ -62,7 +62,10 @@ filegroup(
         "//tools/base/bazel/platforms:macos-arm64": [
             "//prebuilts/studio/layoutlib/data/mac-arm",
         ],
-        "//conditions:default": [
+        "//tools/base/bazel/platforms:linux-aarch64": [
+            "//prebuilts/studio/layoutlib/data/linux-arm",
+        ],
+        "//tools/base/bazel/platforms:linux-x86_64": [
             "//prebuilts/studio/layoutlib/data/linux",
         ],
     }),
